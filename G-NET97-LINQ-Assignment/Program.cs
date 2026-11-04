@@ -38,6 +38,26 @@ namespace G_NET97_LINQ_Assignment
             //5. Get all products that are in stock (UnitsInStock > 0) and belong to the "Condiments" category.
 
             //var resulte = ProductList.Where(p => p.UnitsInStock > 0&&p.Category== "Condiments");
+
+
+
+            /*             
+             6. Create a new anonymous type with three properties:
+            ● Name → the product name
+            ● Price → the unit price
+            ● StockStatus → a string: "Available" if UnitsInStock > 0,
+            otherwise "Out of Stock"
+            ● Print the result.
+             */
+
+            //var resulte = ProductList.Select(p => new
+            //{
+            //    Name = p.ProductName,
+            //    Price = p.UnitPrice,
+            //    StockStatus = p.UnitsInStock > 0 ? "Available" : "out os stock",
+            //});
+            //foreach (var cp in resulte)
+            //    Console.WriteLine($"Name: {cp.Name}, Price: {cp.Price}, Status: {cp.StockStatus}");
         }
     }
 }
