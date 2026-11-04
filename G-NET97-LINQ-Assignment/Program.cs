@@ -34,6 +34,10 @@ namespace G_NET97_LINQ_Assignment
             //4. Get all products where UnitPrice is between 10 and 30
             //var resulte = ProductList.Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
 
+
+            //5. Get all products that are in stock (UnitsInStock > 0) and belong to the "Condiments" category.
+
+            //var resulte = ProductList.Where(p => p.UnitsInStock > 0&&p.Category== "Condiments");
         }
     }
 }
