@@ -58,6 +58,14 @@ namespace G_NET97_LINQ_Assignment
             //});
             //foreach (var cp in resulte)
             //    Console.WriteLine($"Name: {cp.Name}, Price: {cp.Price}, Status: {cp.StockStatus}");
+
+
+            //7. Print each product's name along with its position (1-based) in the list. Expected format: 1.Chai, 2.Chang, etc.
+
+            //var resulte = ProductList.Select((p,index)=>new { index=index+1,name=p.ProductName});
+            //foreach (var p in resulte)
+            //    Console.WriteLine($"{p.index} - name : {p.name}");
+
         }
     }
 }
