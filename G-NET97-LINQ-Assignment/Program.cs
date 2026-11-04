@@ -19,6 +19,9 @@ namespace G_NET97_LINQ_Assignment
             //int productsize = 5;
             //var resulte = ProductList.Skip((productpage - 1) * productsize).Take(productsize);
 
+            //3. Take products from the list as long as Their UnitPrice is less than $25(list is ordered by price).
+            //var resulte = ProductList.TakeWhile(p => p.UnitPrice <= 25);
+
         }
     }
 }
