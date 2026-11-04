@@ -89,6 +89,13 @@ namespace G_NET97_LINQ_Assignment
             //             select new { c.CustomerID, o.OrderDate };
 
 
+            //11. Show position number alongside ProductName
+
+            //var resulte = ProductList.Select((p, index) => new { Position = index + 1,Name = p.ProductName });
+            //foreach (var item in resulte)
+            //{
+            //    Console.WriteLine($"{item.Position}. {item.Name}");
+            //}
         }
     }
 }
