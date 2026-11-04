@@ -11,8 +11,14 @@ namespace G_NET97_LINQ_Assignment
         static void Main(string[] args)
         {
             //1. Get top 3 most expensive products
-
             //var top3Expensive = ProductList.OrderByDescending(p => p.UnitPrice).Take(3);
+
+            //2. show page 2 of products, with page size = 5
+
+            //int productpage = 2;
+            //int productsize = 5;
+            //var resulte = ProductList.Skip((productpage - 1) * productsize).Take(productsize);
+
         }
     }
 }
