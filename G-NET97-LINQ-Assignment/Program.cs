@@ -2,6 +2,7 @@
 using LINQ.DataSources;
 using LINQ.Models;
 using System.Drawing;
+using System.Numerics;
 using static LINQ.DataSources.Source;
 
 namespace G_NET97_LINQ_Assignment
@@ -79,11 +80,15 @@ namespace G_NET97_LINQ_Assignment
             //{
             //    Console.WriteLine($"name : {item.ProductName}  UnitsInStock: {item.UnitsInStock}");
             //}
-        
-        
-        
-        
-        
+
+            //10. Using QUERY SYNTAX with a compound from clause, list    all orders placed in 1997 or later showing CustomerID and OrderDate.
+
+            //var orders = from c in CustomerList
+            //             from o in c.Orders
+            //             where o.OrderDate >= new DateTime(1997, 1, 1)
+            //             select new { c.CustomerID, o.OrderDate };
+
+
         }
     }
 }
