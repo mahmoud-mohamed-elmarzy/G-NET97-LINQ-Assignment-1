@@ -23,7 +23,14 @@ namespace G_NET97_LINQ_Assignment
             //var resulte = ProductList.TakeWhile(p => p.UnitPrice <= 25);
 
             //4. Check if ALL products in the "Seafood" category are in stock
-            //var resulte = ProductList.Where(p => p.Category == "Seafood").All(p=>p.UnitsInStock>0);
+            //bool resulte = ProductList.Where(p => p.Category == "Seafood").All(p=>p.UnitsInStock>0);
+
+            /*
+             5. Check if the ID list contains 9
+            int[] ids = { 3, 9, 13, 18 };
+             */
+            //int[] ids = { 3, 9, 13, 18 };
+            //bool result = ids.Contains(9);
         }
     }
 }
