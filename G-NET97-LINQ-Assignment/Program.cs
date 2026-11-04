@@ -22,6 +22,8 @@ namespace G_NET97_LINQ_Assignment
             //3. Take products from the list as long as Their UnitPrice is less than $25(list is ordered by price).
             //var resulte = ProductList.TakeWhile(p => p.UnitPrice <= 25);
 
+            //4. Check if ALL products in the "Seafood" category are in stock
+            //var resulte = ProductList.Where(p => p.Category == "Seafood").All(p=>p.UnitsInStock>0);
         }
     }
 }
