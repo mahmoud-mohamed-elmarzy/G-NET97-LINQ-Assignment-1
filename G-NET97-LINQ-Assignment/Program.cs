@@ -71,6 +71,19 @@ namespace G_NET97_LINQ_Assignment
 
             //var resulte = ProductList.OrderBy(p => p.Category).ThenByDescending(p => p.Category);
 
+
+            //9. Get all products from the "Beverages" category, sorted by  UnitsInStock descending. Print name and stock.
+
+            //var resulte = ProductList.Where(p => p.Category == "Beverages").OrderByDescending(p => p.UnitsInStock);
+            //foreach (var item in resulte)
+            //{
+            //    Console.WriteLine($"name : {item.ProductName}  UnitsInStock: {item.UnitsInStock}");
+            //}
+        
+        
+        
+        
+        
         }
     }
 }
