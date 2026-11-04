@@ -109,6 +109,22 @@ namespace G_NET97_LINQ_Assignment
 
             //var resulte = Arr.OrderBy(a => a.Length).ThenBy(a => a, StringComparer.OrdinalIgnoreCase);
 
+
+            /*
+             
+             13. Create a list of all digits in the array whose second
+            letter is 'i' that is reversed from the order in the
+            original array.
+             */
+
+            //string[] digits = { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
+
+            //var result = digits
+            //    .Where(w => w.Length > 1 && w[1] == 'i')
+            //    .Reverse();
+            //foreach (var i in result)
+            //    Console.WriteLine(i);
+
         }
     }
 }
