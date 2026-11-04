@@ -31,6 +31,14 @@ namespace G_NET97_LINQ_Assignment
              */
             //int[] ids = { 3, 9, 13, 18 };
             //bool result = ids.Contains(9);
+
+            //6.Group all products by Category and print each group with its product count.
+            //var categoryGroups = ProductList.GroupBy(p => p.Category);
+            //foreach (var group in categoryGroups)
+            //{
+            //    Console.WriteLine($"Category: {group.Key}, Count: {group.Count()}");
+            //}
+
         }
     }
 }
