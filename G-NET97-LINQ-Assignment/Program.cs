@@ -66,6 +66,11 @@ namespace G_NET97_LINQ_Assignment
             //foreach (var p in resulte)
             //    Console.WriteLine($"{p.index} - name : {p.name}");
 
+
+            //8.Sort ProductList by Category ascending, then within each category, sort by UnitPrice descending.
+
+            //var resulte = ProductList.OrderBy(p => p.Category).ThenByDescending(p => p.Category);
+
         }
     }
 }
