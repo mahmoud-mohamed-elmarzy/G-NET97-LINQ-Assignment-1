@@ -96,6 +96,19 @@ namespace G_NET97_LINQ_Assignment
             //{
             //    Console.WriteLine($"{item.Position}. {item.Name}");
             //}
+
+
+            /*
+             
+             12. Sort first by-word length and then by a
+            case-insensitive sort of the words in an array.
+
+            String [] Arr = {"aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry"};
+             */
+            //String[] Arr = { "aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry" };
+
+            //var resulte = Arr.OrderBy(a => a.Length).ThenBy(a => a, StringComparer.OrdinalIgnoreCase);
+
         }
     }
 }
