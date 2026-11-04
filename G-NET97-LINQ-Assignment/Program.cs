@@ -1,7 +1,8 @@
 ﻿
-using static LINQ.DataSources.Source;
 using LINQ.DataSources;
 using LINQ.Models;
+using System.Drawing;
+using static LINQ.DataSources.Source;
 
 namespace G_NET97_LINQ_Assignment
 {
@@ -21,6 +22,14 @@ namespace G_NET97_LINQ_Assignment
             //var resulte = ProductList.Select(p => p.ProductName);
             //foreach (var name in resulte)
             //    Console.WriteLine($"name : {name}");
+
+
+            //   3.Sort all products by UnitPrice(ascending). Print each product's name and price.
+
+
+            var resulte = ProductList.OrderByDescending(p => p.UnitPrice);
+            foreach (var p in resulte)
+                Console.WriteLine($"name : {p.ProductName} price : {p.UnitPrice}");
         }
     }
 }
