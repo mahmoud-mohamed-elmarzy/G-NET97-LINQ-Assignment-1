@@ -25,11 +25,15 @@ namespace G_NET97_LINQ_Assignment
 
 
             //   3.Sort all products by UnitPrice(ascending). Print each product's name and price.
+            //var resulte = ProductList.OrderByDescending(p => p.UnitPrice);
+            //foreach (var p in resulte)
+            //    Console.WriteLine($"name : {p.ProductName} price : {p.UnitPrice}");
 
 
-            var resulte = ProductList.OrderByDescending(p => p.UnitPrice);
-            foreach (var p in resulte)
-                Console.WriteLine($"name : {p.ProductName} price : {p.UnitPrice}");
+
+            //4. Get all products where UnitPrice is between 10 and 30
+            //var resulte = ProductList.Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
+
         }
     }
 }
