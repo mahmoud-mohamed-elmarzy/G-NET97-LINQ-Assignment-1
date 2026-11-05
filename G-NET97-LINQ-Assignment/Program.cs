@@ -100,6 +100,9 @@ namespace G_NET97_LINQ_Assignment
             //16. Get the first product whose price is greater than $50.
             //var resulte = ProductList.First(p => p.UnitPrice >= 50);
 
+            //17. Try to get the first product with a price > $500. it returns nullinstead of throwing.
+            //var resulte = ProductList.FirstOrDefault(p => p.UnitPrice >= 500);
+
 
         }
     }
