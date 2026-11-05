@@ -91,6 +91,10 @@ namespace G_NET97_LINQ_Assignment
             //var resulte = list1.Except(list2, StringComparer.OrdinalIgnoreCase);
 
 
+            //15. Build a Dictionary<int, Product> keyed by ProductID. Then retrieve and print the product with ID = 18.
+            //var resulte = ProductList.ToDictionary(p => p.ProductID);
+            //var productID = resulte[18];
+            //Console.WriteLine(productID.ProductName);
         }
     }
 }
