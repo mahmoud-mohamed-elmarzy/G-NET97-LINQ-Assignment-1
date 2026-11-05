@@ -64,6 +64,8 @@ namespace G_NET97_LINQ_Assignment
             //decimal resulte01 = ProductList.Max(p=>p.UnitPrice);
             //decimal resulte02 = ProductList.Min(p=>p.UnitPrice);
 
+            //12. Get a distinct list of all product categories
+            //var resulte = ProductList.Select(p => p.Category).Distinct();
 
         }
     }
