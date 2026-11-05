@@ -42,7 +42,9 @@ namespace G_NET97_LINQ_Assignment
             //7. Group products by Category and project only product names per  group
 
             //var resulte = ProductList.GroupBy(p => p.Category).Select(g => new { name = g.Select(p => p.ProductName) });
-           
+
+            //8. Find all categories that have MORE THAN 3 products
+            //var resulte = ProductList.GroupBy(p => p.Category).Where(p=>p.Count()>3).Select(p=>p.Key);
 
 
 
