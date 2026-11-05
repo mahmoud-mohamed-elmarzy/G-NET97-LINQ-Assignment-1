@@ -108,6 +108,10 @@ namespace G_NET97_LINQ_Assignment
 
             //19. Generate even numbers between 1 and 30.
             //var resulte = Enumerable.Range(1, 30).Where(i=>i%2==0);
+
+            //20. Concatenate the first 3 product names with the first 3 customer company names into a single sequence.
+
+            //var resulte = ProductList.Take(3).Select(p => p.ProductName).Concat(CustomerList.Take(3).Select(c => c.CustomerName));
         }
     }
 }
