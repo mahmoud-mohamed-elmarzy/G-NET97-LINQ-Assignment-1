@@ -79,6 +79,18 @@ namespace G_NET97_LINQ_Assignment
             //int[] setB = { 3, 6, 9, 12, 15, 13 };
             //var resulte = setA.Except(setB);
 
+
+            /*
+             14. Find countries that appear in list1 but NOT in list2
+            (case-insensitive).
+            string[] list1 = { "Germany", "France", "UK", "Spain" };
+            string[] list2 = { "france", "SPAIN", "Italy" };
+             */
+            //string[] list1 = { "Germany", "France", "UK", "Spain" };
+            //string[] list2 = { "france", "SPAIN", "Italy" };
+            //var resulte = list1.Except(list2, StringComparer.OrdinalIgnoreCase);
+
+
         }
     }
 }
