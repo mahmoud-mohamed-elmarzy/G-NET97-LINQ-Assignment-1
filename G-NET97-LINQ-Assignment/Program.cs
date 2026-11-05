@@ -60,6 +60,10 @@ namespace G_NET97_LINQ_Assignment
             //10. Calculate the total number of units in stock across all products
             //var resulte = ProductList.Sum(p=>p.UnitsInStock);
 
+            //11. Find the CHEAPEST and MOST EXPENSIVE product prices
+            //decimal resulte01 = ProductList.Max(p=>p.UnitPrice);
+            //decimal resulte02 = ProductList.Min(p=>p.UnitPrice);
+
 
         }
     }
