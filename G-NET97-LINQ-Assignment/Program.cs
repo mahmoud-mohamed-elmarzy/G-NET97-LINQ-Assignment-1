@@ -95,6 +95,12 @@ namespace G_NET97_LINQ_Assignment
             //var resulte = ProductList.ToDictionary(p => p.ProductID);
             //var productID = resulte[18];
             //Console.WriteLine(productID.ProductName);
+
+
+            //16. Get the first product whose price is greater than $50.
+            //var resulte = ProductList.First(p => p.UnitPrice >= 50);
+
+
         }
     }
 }
