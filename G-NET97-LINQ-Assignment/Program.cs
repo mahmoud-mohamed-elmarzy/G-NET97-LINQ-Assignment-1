@@ -56,10 +56,11 @@ namespace G_NET97_LINQ_Assignment
             //                     Count = g.Count(),
             //                     TotalOrderValue = g.Sum(c => c.Orders.Sum(o => o.Total))
             //                 };
-       
-        
-        
-        
+
+            //10. Calculate the total number of units in stock across all products
+            //var resulte = ProductList.Sum(p=>p.UnitsInStock);
+
+
         }
     }
 }
