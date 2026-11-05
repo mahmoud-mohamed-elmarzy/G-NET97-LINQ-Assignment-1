@@ -39,6 +39,14 @@ namespace G_NET97_LINQ_Assignment
             //    Console.WriteLine($"Category: {group.Key}, Count: {group.Count()}");
             //}
 
+            //7. Group products by Category and project only product names per  group
+
+            //var resulte = ProductList.GroupBy(p => p.Category).Select(g => new { name = g.Select(p => p.ProductName) });
+           
+
+
+
+
         }
     }
 }
