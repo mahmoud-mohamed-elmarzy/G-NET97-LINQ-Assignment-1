@@ -105,6 +105,9 @@ namespace G_NET97_LINQ_Assignment
 
             //18. Generate a multiplication table row for 7
             //var restulte = Enumerable.Range(1, 10).Select(i=>i*7);
+
+            //19. Generate even numbers between 1 and 30.
+            //var resulte = Enumerable.Range(1, 30).Where(i=>i%2==0);
         }
     }
 }
