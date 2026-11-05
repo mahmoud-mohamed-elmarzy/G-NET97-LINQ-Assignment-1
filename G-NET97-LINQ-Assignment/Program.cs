@@ -112,6 +112,9 @@ namespace G_NET97_LINQ_Assignment
             //20. Concatenate the first 3 product names with the first 3 customer company names into a single sequence.
 
             //var resulte = ProductList.Take(3).Select(p => p.ProductName).Concat(CustomerList.Take(3).Select(c => c.CustomerName));
+
+            //21. Pair each product with a customer (by position) and produce a string "ProductName sold to CompanyName".
+            //var resulte = ProductList.Zip(CustomerList, (p, c) => $"{p.ProductName} sold to {c.CustomerName}");
         }
     }
 }
