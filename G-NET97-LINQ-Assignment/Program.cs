@@ -1,6 +1,7 @@
 ﻿
 using LINQ.DataSources;
 using LINQ.Models;
+using System.Diagnostics.Metrics;
 using System.Drawing;
 using System.Numerics;
 using static LINQ.DataSources.Source;
@@ -46,9 +47,19 @@ namespace G_NET97_LINQ_Assignment
             //8. Find all categories that have MORE THAN 3 products
             //var resulte = ProductList.GroupBy(p => p.Category).Where(p=>p.Count()>3).Select(p=>p.Key);
 
-
-
-
+            //9. Using QUERY SYNTAX, group customers by Country, and for each  group select { Country, Count, TotalOrderValue }.
+            //    var resulte= from c in CustomerList
+            //                 group c by c.Country into g
+            //                 select new
+            //                 {
+            //                     Country = g.Key,
+            //                     Count = g.Count(),
+            //                     TotalOrderValue = g.Sum(c => c.Orders.Sum(o => o.Total))
+            //                 };
+       
+        
+        
+        
         }
     }
 }
