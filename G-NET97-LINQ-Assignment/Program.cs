@@ -103,7 +103,8 @@ namespace G_NET97_LINQ_Assignment
             //17. Try to get the first product with a price > $500. it returns nullinstead of throwing.
             //var resulte = ProductList.FirstOrDefault(p => p.UnitPrice >= 500);
 
-
+            //18. Generate a multiplication table row for 7
+            //var restulte = Enumerable.Range(1, 10).Select(i=>i*7);
         }
     }
 }
